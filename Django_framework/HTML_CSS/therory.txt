@@ -1,0 +1,88 @@
+HTML:
+      hyper text markup language
+
+html contain tag
+
+there are 2 type of tags
+
+1) singular tag
+2) paired tag
+
+=> there are only 3 type of singular tag
+
+<br>
+<hr>
+<img>
+
+=> paired tag:
+               which came with opening and closing tag
+
+               e.g <opening tag> ........content goes here <ending tag>
+
+----------------------------------------------------------------------------------------------------------    
+heading tag:
+
+<h1>........</h1>
+.
+.
+<h6>..........</h6>
+
+--------------------------------------------------------------------------------------------------------------
+paragraph tag:
+                which is represent by <p> tag
+
+--------------------------------------------------------------------------------------------------------------
+formatting element:
+
+<b> : bold
+<i> : italic
+<u> : underline
+<sup> : superscript
+<sub> : subscript
+<mark> : highlight
+<del> : delete
+<var> : for math or programming purpose
+
+--------------------------------------------------------------------------------------------------------------
+entities
+
+&nbsp; : non breaking space
+
+&lt : less than
+
+&gt : greater than
+
+----------------------------------------------------------------------------------------------------------------
+list in html
+
+ there are mainly 3 type of tag
+
+ 1) order list
+ 2) unorder list
+ 3) description list
+
+--------------------------------------------------------------------------------------------------------------
+table tag:
+
+css: 
+      cascading style sheet 
+
+ there are 3 ways to implement css
+ 
+ 1) inline css
+ 2) internal css
+ 3) external css
+
+ inline css syntax:
+                    style="property : value"
+ internal css :
+                  which is apply for specific web page
+
+                  using of <style> tag we can use types of selector
+
+                  it contain different different types of selector
+
+                  1) element selector
+                  2) class selector
+                  3) id selector
+                  4) universal selector                   
